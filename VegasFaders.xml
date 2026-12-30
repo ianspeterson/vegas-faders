@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GMA3 DataVersion="2.5.1.1">
+  <UserPlugin Name="Vegas Faders" Author="Ian Peterson" Version="1.0.1.0">
+    <ComponentLua Name="VegasFaders" FileName="VegasFaders.lua"/>
+  </UserPlugin>
+</GMA3>
